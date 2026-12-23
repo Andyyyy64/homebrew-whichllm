@@ -3,8 +3,8 @@ class Whichllm < Formula
 
   desc "Find the best local LLM that actually runs on your hardware"
   homepage "https://github.com/Andyyyy64/whichllm"
-  url "https://files.pythonhosted.org/packages/b0/40/483ef45bebaecab39365a362c485452dd7fcd66e0d39d640bc4464e8946d/whichllm-0.6.10.tar.gz"
-  sha256 "c27b1581a88e9c3d2b1ad6b1d3396bcf94991b764aa3b826d5e9344b8b815981"
+  url "https://files.pythonhosted.org/packages/5b/f6/ab72365ec85777660722a61eac10370a668a71640c4eb1d1cef21ab37b29/whichllm-0.6.11.tar.gz"
+  sha256 "f07c1456c9b9196ba8be26885fce6f848f49b9f87a94e11ab986ce13a4d3c340"
   license "MIT"
 
   depends_on "python@3.13"
@@ -12,8 +12,8 @@ class Whichllm < Formula
   preserve_rpath
 
   resource "whichllm-bin" do
-    url "https://files.pythonhosted.org/packages/a9/cf/477b5b08a0bb303b40d843bb0506b2a4a3fccc807bfaf07fcb72a14c26e5/whichllm-0.6.10-py3-none-any.whl"
-    sha256 "108fd13c93eac73d24646ce211c9b5868f98f8c329c73db6f6b15b894725ec22"
+    url "https://files.pythonhosted.org/packages/75/f9/b16818901d1b78e2b66c6cb36aeba3883200f825598cbfe0843e6e620dc4/whichllm-0.6.11-py3-none-any.whl"
+    sha256 "cabc473323b32545c2e0d201e5e5e1581c56d32b0780eac185ee0816bc2fbd40"
   end
 
   resource "setuptools" do
